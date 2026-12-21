@@ -1,6 +1,10 @@
 # Некрополис
 
+[![Deploy to GitHub Pages](https://github.com/troyan-dy/td-game/actions/workflows/pages.yml/badge.svg)](https://github.com/troyan-dy/td-game/actions/workflows/pages.yml)
+
 Браузерная tower defense в тёмном пиксельном фэнтези. Ты хранитель некрополиса: строй некромантские башни вдоль дороги и не дай рыцарям, священникам и осадным повозкам дойти до древнего склепа. 20 волн с боссами на 10-й и 20-й, примерно полчаса.
+
+**[Играть в браузере (GitHub Pages)](https://troyan-dy.github.io/td-game/)**
 
 ## Как играть
 
